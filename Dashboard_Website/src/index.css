@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@layer base {
+  .material-symbols-outlined {
+    font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  }
+  body {
+    font-family: 'Public Sans', sans-serif;
+  }
+  .font-manrope { font-family: 'Manrope', sans-serif; }
+}
+
+@layer utilities {
+  .ghost-border { outline: 1px solid rgba(169, 180, 185, 0.15); }
+  .glass-nav { backdrop-filter: blur(20px); }
+}

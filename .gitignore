@@ -1,0 +1,10 @@
+# Ignore virtual environments and cache
+venv/
+__pycache__/
+
+# Ignore the Firebase JSON key file
+*.json
+
+# Ignore the files where we will hide our API keys (we will create these next)
+.env
+config.h
